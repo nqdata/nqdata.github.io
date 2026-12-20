@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NQ Data | Starlink, Networking, CCTV & Digital Signage | Innisfail & FNQ</title>
+<meta name="claude:search" content="A one-page business website for a tech installer covering Starlink, networking, CCTV, digital signage and niche projects. Dark black page with white condensed headings, green accents, real job photos, service cards and a quote request form.">
+<meta name="description" content="NQ Data installs Starlink, home and business networks, CCTV and digital signage across Innisfail, Cairns, Tully, Mission Beach and the Atherton Tablelands.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="NQ Data | Far North Queensland Tech Installs">
+<meta property="og:description" content="Starlink, networking, CCTV and digital signage for homes and businesses across FNQ.">
+<meta property="og:image" content="assets/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--panel:#141414;--line:#262626;--text:#fff;--muted:#a3a3a3;--green:#39FF14}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Barlow',sans-serif;font-size:17px;line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.btn,.nav a,.tag{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em}
+h1{font-size:clamp(44px,7vw,84px);font-weight:800;line-height:.95}
+h2{font-size:clamp(34px,4.5vw,52px);font-weight:800;line-height:1}
+h3{font-size:26px;font-weight:700;line-height:1.1}
+.tag{display:inline-flex;align-items:center;gap:10px;color:var(--green);font-weight:700;font-size:15px;letter-spacing:.12em;margin-bottom:16px}
+.tag::before{content:"";width:28px;height:3px;background:var(--green)}
+.muted{color:var(--muted)}
+.btn{display:inline-block;padding:14px 28px;font-weight:700;font-size:18px;border:2px solid var(--green);background:var(--green);color:#000;transition:.15s}
+.btn:hover{background:transparent;color:var(--green)}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.btn.ghost:hover{border-color:var(--green);color:var(--green)}
+header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+header .logo img{height:34px;width:auto}
+.nav{display:flex;gap:28px;align-items:center}
+.nav a{font-weight:600;font-size:17px;color:var(--muted)}
+.nav a:hover{color:#fff}
+.nav .btn{padding:8px 18px;font-size:16px;color:#000}
+.nav .btn:hover{color:var(--green)}
+.menu-btn{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+.hero{position:relative;min-height:86vh;display:flex;align-items:center;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:75% center;opacity:.85}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.92) 25%,rgba(10,10,10,.35) 65%,rgba(10,10,10,0))}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero p{max-width:560px;font-size:20px;margin:24px 0 36px;color:#d4d4d4}
+.hero .actions{display:flex;gap:16px;flex-wrap:wrap}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+.strip .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:22px 24px;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:700;font-size:19px;letter-spacing:.06em}
+.strip span::before{content:"■ ";color:var(--green);font-size:12px;vertical-align:middle}
+section{padding:110px 0}
+.head{max-width:640px;margin-bottom:56px}
+.head p{margin-top:16px}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:var(--panel);border:1px solid var(--line);transition:.2s}
+.card:hover{border-color:var(--green)}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.card .body{padding:28px}
+.card p{color:var(--muted);margin:10px 0 18px}
+.card ul{list-style:none;display:grid;gap:6px}
+.card li{padding-left:22px;position:relative;font-size:16px}
+.card li::before{content:"";position:absolute;left:0;top:10px;width:10px;height:3px;background:var(--green)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.who{background:var(--panel);border:1px solid var(--line);padding:40px}
+.who h3{margin-bottom:12px}
+.who h3 span{color:var(--green)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{border-top:3px solid var(--green);padding-top:24px}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:48px;color:#333;display:block;line-height:1;margin-bottom:10px}
+.step p{color:var(--muted);margin-top:8px}
+.areas{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.areas span{border:1px solid var(--line);padding:10px 18px;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:700;font-size:18px}
+.areas span.home{border-color:var(--green);color:var(--green)}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
+.contact .info a{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:30px;margin-top:6px}
+.contact .info a:hover{color:var(--green)}
+.contact .info div{margin-bottom:28px}
+form{display:grid;gap:16px;background:var(--panel);border:1px solid var(--line);padding:32px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-family:'Barlow Condensed',sans-serif;font-weight:700}
+input,select,textarea{background:#0a0a0a;border:1px solid var(--line);color:#fff;padding:13px 14px;font:inherit;font-size:16px;text-transform:none;letter-spacing:0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--green)}
+textarea{min-height:120px;resize:vertical}
+form .btn{cursor:pointer;justify-self:start}
+.hidden{display:none}
+.niche{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;border:1px solid var(--green);padding:48px;background:var(--panel)}
+.niche h2 span{color:var(--green)}
+.niche p{margin-top:16px;max-width:520px}
+.niche ul{list-style:none;display:grid;gap:14px}
+.niche li{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:700;font-size:21px;padding-left:26px;position:relative}
+.niche li::before{content:"";position:absolute;left:0;top:12px;width:14px;height:3px;background:var(--green)}
+.callbar{display:none}
+.reviews{display:none}
+.reviews.show{display:block}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+footer img{height:28px;width:auto}
+@media(max-width:860px){
+ .nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#0a0a0a;padding:24px;border-bottom:1px solid var(--line)}
+ .nav.open{display:flex}
+ .menu-btn{display:block}
+ .services,.split,.steps,.contact,.row,.niche{grid-template-columns:1fr}
+ .niche{padding:28px}
+ .hero::after{background:linear-gradient(180deg,rgba(10,10,10,.55),rgba(10,10,10,.9))}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--green);color:#000;justify-content:center;align-items:center;gap:10px;height:60px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:.03em}
+ body{padding-bottom:60px}
+ section{padding:72px 0}
+ .strip .wrap{justify-content:flex-start}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a href="#top" class="logo"><img src="assets/logo.svg" alt="NQ Data"></a>
+  <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')">&#9776;</button>
+  <nav class="nav" onclick="this.classList.remove('open')">
+   <a href="#services">Services</a>
+   <a href="#niche">Niche projects</a>
+   <a href="#areas">Areas</a>
+   <a href="#contact" class="btn">Get a quote</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+
+<section class="hero" style="padding:0">
+ <img src="assets/hero.jpg" alt="Starlink dish on a Queenslander roof in Far North Queensland">
+ <div class="wrap">
+  <div class="tag">Innisfail &middot; Far North Queensland</div>
+  <h1>Connected.<br>Secure.<br>On screen.</h1>
+  <p>Starlink, networking, CCTV and digital signage for homes and businesses across Far North Queensland. Local installer, tidy work, straight answers.</p>
+  <div class="actions">
+   <a href="#contact" class="btn">Get a free quote</a>
+   <a href="tel:0475704857" class="btn ghost">Call 0475 704 857</a>
+  </div>
+ </div>
+</section>
+
+<div class="strip">
+ <div class="wrap">
+  <span>Starlink</span><span>Networking</span><span>CCTV</span><span>Digital Signage</span><span>Niche Projects</span>
+ </div>
+</div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="head">
+   <div class="tag">What we do</div>
+   <h2>Four services. Done properly.</h2>
+   <p class="muted">Everything is installed neat, tested on site and explained before we leave.</p>
+  </div>
+  <div class="services">
+   <article class="card">
+    <img src="assets/starlink.jpg" alt="Starlink dish on a roof mount" loading="lazy">
+    <div class="body">
+     <h3>Starlink installs</h3>
+     <p>Fast, reliable internet anywhere in the region, mounted properly so it stays up through the wet season.</p>
+     <ul><li>Roof, pole and wall mounts</li><li>Clean cable runs into the house or shed</li><li>Wi-Fi setup and coverage for the whole property</li></ul>
+    </div>
+   </article>
+   <article class="card">
+    <img src="assets/networking.jpg" alt="Tidy network rack with patch cables" loading="lazy">
+    <div class="body">
+     <h3>Networking & Wi-Fi</h3>
+     <p>Fix the dead spots and the dropouts. Wired where it matters, strong Wi-Fi everywhere else.</p>
+     <ul><li>Data cabling and network points</li><li>Mesh and access point Wi-Fi</li><li>Small racks, switches and shed links</li></ul>
+    </div>
+   </article>
+   <article class="card">
+    <img src="assets/cctv.jpg" alt="Security camera under a house eave" loading="lazy">
+    <div class="body">
+     <h3>CCTV & security</h3>
+     <p>Quality IP camera systems you can check from your phone, set up to record what matters.</p>
+     <ul><li>4K/8MP PoE cameras and NVRs</li><li>Phone app access and alerts</li><li>Homes, sheds, shops and farms</li></ul>
+    </div>
+   </article>
+   <article class="card">
+    <img src="assets/signage.jpg" alt="Digital menu screen in a cafe" loading="lazy">
+    <div class="body">
+     <h3>Digital signage</h3>
+     <p>Screens that sell for you. We install them and keep the content fresh so you don't have to.</p>
+     <ul><li>Menu boards, window and in-store screens</li><li>Mounting, power and media players</li><li>Ongoing content management plans</li></ul>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="niche" style="padding-top:0">
+ <div class="wrap">
+  <div class="niche">
+   <div>
+    <div class="tag">Niche projects</div>
+    <h2>Don't know who to call?<br><span>Call me.</span></h2>
+    <p class="muted">If it's techy, a bit unusual, and nobody else wants to touch it, there's a good chance I can sort it. Odd jobs, one-off builds and problems that don't fit in a box.</p>
+    <a href="#contact" class="btn" style="margin-top:28px">Ask about your project</a>
+   </div>
+   <ul>
+    <li>Custom PC builds & upgrades</li>
+    <li>Smart home & automation</li>
+    <li>Wireless links to sheds & outbuildings</li>
+    <li>TV, projector & AV setups</li>
+    <li>Raspberry Pi & custom electronics</li>
+    <li>Arcade machine & pinball repairs</li>
+    <li>3D printing & one-off parts</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap split">
+  <div class="who">
+   <div class="tag">For homes</div>
+   <h3>Your place, <span>sorted.</span></h3>
+   <p class="muted">Reliable internet on acreage, Wi-Fi that reaches the back shed, and cameras you can actually check from your phone.</p>
+  </div>
+  <div class="who">
+   <div class="tag">For businesses</div>
+   <h3>Your shop, <span>switched on.</span></h3>
+   <p class="muted">Solid networks, security for the premises, and digital screens that promote your business, set up and looked after by one local contact.</p>
+  </div>
+ </div>
+</section>
+
+<section id="process" style="padding-top:0">
+ <div class="wrap">
+  <div class="head">
+   <div class="tag">How it works</div>
+   <h2>Simple from start to finish.</h2>
+  </div>
+  <div class="steps">
+   <div class="step"><h3>Quote</h3><p>Tell us what you need. You'll get a clear, fixed quote with no surprises.</p></div>
+   <div class="step"><h3>Install</h3><p>Booked in, installed neat, tested and walked through with you on the day.</p></div>
+   <div class="step"><h3>Support</h3><p>Local and a phone call away if anything needs a tweak down the track.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- REVIEWS: when you have real Google reviews, paste them in below and change class="reviews" to class="reviews show" -->
+<section id="reviews" class="reviews" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><div class="tag">Reviews</div><h2>What customers say.</h2></div>
+  <div class="split">
+   <div class="who"><p>"PASTE REVIEW TEXT"</p><p class="muted" style="margin-top:12px">Customer name, Town</p></div>
+   <div class="who"><p>"PASTE REVIEW TEXT"</p><p class="muted" style="margin-top:12px">Customer name, Town</p></div>
+  </div>
+  <a href="#" class="btn ghost" style="margin-top:24px">See all reviews on Google</a>
+ </div>
+</section>
+
+<section id="areas" style="padding-top:0">
+ <div class="wrap">
+  <div class="head">
+   <div class="tag">Service areas</div>
+   <h2>Based in Innisfail. Covering FNQ.</h2>
+  </div>
+  <div class="areas">
+   <span class="home">Innisfail</span><span>Cassowary Coast</span><span>Cairns</span><span>Tully</span><span>Mission Beach</span><span>Atherton Tablelands</span>
+  </div>
+ </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+ <div class="wrap contact">
+  <div class="info">
+   <div class="tag">Get in touch</div>
+   <h2 style="margin-bottom:32px">Get a free quote.</h2>
+   <div><span class="muted">Phone</span><a href="tel:0475704857">0475 704 857</a></div>
+   <div><span class="muted">Email</span><a href="mailto:sam@nqdata.com.au">sam@nqdata.com.au</a></div>
+   <p class="muted">Send through a few details and we'll get back to you within one business day.</p>
+  </div>
+  <form method="POST" action="https://formsubmit.co/sam@nqdata.com.au">
+   <input type="hidden" name="_subject" value="New NQ Data quote request">
+   <input type="hidden" name="_next" value="https://nqdata.com.au/thanks.html">
+   <input type="hidden" name="_template" value="table">
+   <input type="text" name="_honey" class="hidden">
+   <div class="row">
+    <label>Name<input name="name" required></label>
+    <label>Phone<input name="phone" type="tel" required></label>
+   </div>
+   <div class="row">
+    <label>Email<input name="email" type="email"></label>
+    <label>Suburb / town<input name="suburb"></label>
+   </div>
+   <div class="row">
+    <label>Service
+     <select name="service">
+      <option>Starlink</option><option>Networking & Wi-Fi</option><option>CCTV & security</option><option>Digital signage</option><option>Niche project / something else</option><option>Not sure / multiple</option>
+     </select>
+    </label>
+    <label>Home or business
+     <select name="type"><option>Home</option><option>Business</option></select>
+    </label>
+   </div>
+   <label>Job details<textarea name="message" placeholder="What do you need done?"></textarea></label>
+   <button type="submit" class="btn">Send request</button>
+  </form>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <img src="assets/logo.svg" alt="NQ Data">
+  <span>Starlink &middot; Networking &middot; CCTV &middot; Digital Signage &middot; Niche Projects &mdash; Innisfail, FNQ</span>
+  <span>ABN 19 853 808 895 &middot; &copy; <span id="yr"></span> NQ Data</span>
+ </div>
+</footer>
+<a class="callbar" href="tel:0475704857">Call Sam &middot; 0475 704 857</a>
+<script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+</body>
+</html>
