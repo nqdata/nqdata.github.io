@@ -110,6 +110,22 @@ footer img{height:28px;width:auto}
  section{padding:72px 0}
  .strip .wrap{justify-content:flex-start}
 }
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.gallery a{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.gallery a:hover img{transform:scale(1.05)}
+.gallery span{position:absolute;left:0;right:0;bottom:0;padding:10px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:15px}
+@media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}}
+#work h2 span{color:var(--green)}
+.g{color:var(--green)}
+.farm{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;background:var(--panel);border:1px solid var(--line);padding:0;overflow:hidden}
+.farm>div{padding:44px 48px 44px 0}
+.farm img{width:100%;height:100%;min-height:420px;object-fit:cover}
+.farm p{margin-top:16px}
+.ticks{list-style:none;display:grid;gap:10px;margin-top:22px}
+.ticks li{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:700;font-size:19px;padding-left:26px;position:relative}
+.ticks li::before{content:"";position:absolute;left:0;top:11px;width:14px;height:3px;background:var(--green)}
+@media(max-width:900px){.farm{grid-template-columns:1fr;gap:0}.farm>div{padding:8px 24px 32px}.farm img{min-height:240px}}
 </style>
 </head>
 <body>
@@ -121,6 +137,8 @@ footer img{height:28px;width:auto}
   <nav class="nav" onclick="this.classList.remove('open')">
    <a href="#services">Services</a>
    <a href="#niche">Niche projects</a>
+   <a href="#work">Our work</a>
+   <a href="#farm">Farm wireless</a>
    <a href="#areas">Areas</a>
    <a href="#contact" class="btn">Get a quote</a>
   </nav>
@@ -211,8 +229,39 @@ footer img{height:28px;width:auto}
     <li>3D printing & one-off parts</li>
    </ul>
   </div>
+  <div class="tag" style="margin-top:56px">Builds &amp; projects</div>
+  <h2>Things I've <span class="g">built.</span></h2>
+  <div class="gallery">
+   <a href="assets/build-pinball-finished.jpg" target="_blank"><img src="assets/build-pinball-finished.jpg" alt="Custom pinball cabinet" loading="lazy"><span>Custom pinball cabinet</span></a>
+   <a href="assets/build-pinball-cabinet.jpg" target="_blank"><img src="assets/build-pinball-cabinet.jpg" alt="Pinball cabinet build" loading="lazy"><span>Pinball cabinet build</span></a>
+   <a href="assets/build-pinball-backbox.jpg" target="_blank"><img src="assets/build-pinball-backbox.jpg" alt="Backbox fabrication" loading="lazy"><span>Backbox fabrication</span></a>
+  </div>
  </div>
 </section>
+
+<section id="farm" style="padding-top:0">
+ <div class="wrap">
+  <div class="farm">
+   <img src="assets/farm-link.jpg" alt="Wireless bridge antenna on a farmhouse roof overlooking paddocks" loading="lazy">
+   <div>
+    <div class="tag">Farm wireless</div>
+    <h2>Your network, <span class="g">across the whole farm.</span></h2>
+    <p class="muted">Got internet at the house but nothing at the pump, the shed or the back gate? A point-to-point wireless bridge sends your connection across paddocks, often several kilometres with clear line of sight, without digging a trench. Add outdoor Wi-Fi at the other end and your phone can make and take calls over Wi-Fi, even where there's no mobile reception.</p>
+    <ul class="ticks">
+     <li>Irrigation controllers &amp; pump monitoring</li>
+     <li>Cameras on sheds, gates &amp; driveways</li>
+     <li>Intercoms &amp; gate automation</li>
+     <li>Wi-Fi calling in the paddocks &mdash; no mobile reception needed</li>
+     <li>Wi-Fi in sheds, workshops &amp; staff quarters</li>
+     <li>Tank, bore &amp; weather station sensors</li>
+     <li>Anything else that needs a network connection</li>
+    </ul>
+    <a href="#contact" class="btn" style="margin-top:28px">Ask about a farm link</a>
+   </div>
+  </div>
+ </div>
+</section>
+
 
 <section style="padding-top:0">
  <div class="wrap split">
@@ -225,6 +274,23 @@ footer img{height:28px;width:auto}
    <div class="tag">For businesses</div>
    <h3>Your shop, <span>switched on.</span></h3>
    <p class="muted">Solid networks, security for the premises, and digital screens that promote your business, set up and looked after by one local contact.</p>
+  </div>
+ </div>
+</section>
+
+<section id="work" style="padding-top:0">
+ <div class="wrap">
+  <div class="tag">Recent work</div>
+  <h2>Jobs I've <span>done.</span></h2>
+  <div class="gallery">
+   <a href="assets/work-comms-rack.jpg" target="_blank"><img src="assets/work-comms-rack.jpg" alt="Comms rack fit-out" loading="lazy"><span>Comms rack fit-out</span></a>
+   <a href="assets/work-meeting-room.jpg" target="_blank"><img src="assets/work-meeting-room.jpg" alt="Teams meeting room" loading="lazy"><span>Teams meeting room</span></a>
+   <a href="assets/work-signage.jpg" target="_blank"><img src="assets/work-signage.jpg" alt="Digital signage screen" loading="lazy"><span>Digital signage screen</span></a>
+   <a href="assets/work-rooftop-link.jpg" target="_blank"><img src="assets/work-rooftop-link.jpg" alt="Wireless link to outbuilding" loading="lazy"><span>Wireless link to outbuilding</span></a>
+   <a href="assets/work-tv-apartment.jpg" target="_blank"><img src="assets/work-tv-apartment.jpg" alt="TV wall mount" loading="lazy"><span>TV wall mount</span></a>
+   <a href="assets/work-tv-lounge.jpg" target="_blank"><img src="assets/work-tv-lounge.jpg" alt="Flush TV mount" loading="lazy"><span>Flush TV mount</span></a>
+   <a href="assets/work-rooftop-link-2.jpg" target="_blank"><img src="assets/work-rooftop-link-2.jpg" alt="Point-to-point wireless link" loading="lazy"><span>Point-to-point wireless link</span></a>
+   <a href="assets/work-tv-bedroom.jpg" target="_blank"><img src="assets/work-tv-bedroom.jpg" alt="Bedroom TV install" loading="lazy"><span>Bedroom TV install</span></a>
   </div>
  </div>
 </section>
