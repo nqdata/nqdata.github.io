@@ -126,6 +126,34 @@ footer img{height:28px;width:auto}
 .ticks li{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:700;font-size:19px;padding-left:26px;position:relative}
 .ticks li::before{content:"";position:absolute;left:0;top:11px;width:14px;height:3px;background:var(--green)}
 @media(max-width:900px){.farm{grid-template-columns:1fr;gap:0}.farm>div{padding:8px 24px 32px}.farm img{min-height:240px}}
+.gallery small{display:block;font-family:'Barlow',sans-serif;font-weight:400;text-transform:none;letter-spacing:0;font-size:13px;color:#cfcfcf;margin-top:2px}
+.feature{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center;margin-top:36px;background:var(--panel);border:1px solid var(--line)}
+.feature img{width:100%;height:100%;max-height:560px;object-fit:cover;display:block}
+.feature>div{padding:32px 40px 32px 0}
+.feature h3{font-size:36px;margin-top:8px}
+.feature p{margin-top:12px}
+@media(max-width:900px){.feature{grid-template-columns:1fr;gap:0}.feature>div{padding:20px 24px 28px}}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.filters button{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:700;letter-spacing:.04em;font-size:16px;padding:9px 18px;background:transparent;color:var(--text);border:1px solid var(--line);cursor:pointer}
+.filters button.on,.filters button:hover{background:var(--green);color:#000;border-color:var(--green)}
+#workgal{margin-top:20px}
+.gallery a.hide{display:none}
+.ba-job{margin-top:32px;background:var(--panel);border:1px solid var(--line);padding:28px}
+.ba-job h3{font-size:26px}
+.ba-job p{margin-top:6px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.ba a{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;border:1px solid var(--line)}
+.ba img{width:100%;height:100%;object-fit:cover}
+.ba em{position:absolute;top:14px;left:14px;font-style:normal;font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:18px;padding:6px 14px}
+.ba em.before{background:#000;color:#fff;border:1px solid #fff}
+.ba em.after{background:var(--green);color:#000}
+@media(max-width:700px){.ba{grid-template-columns:1fr}}
+.lbox{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:1000;padding:24px;flex-direction:column}
+.lbox.open{display:flex}
+.lbox img{max-width:100%;max-height:82vh;object-fit:contain}
+.lbox p{color:#fff;margin-top:14px;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:18px;text-align:center}
+.lbox button{position:absolute;background:none;border:none;color:#fff;font-size:40px;cursor:pointer;padding:12px;line-height:1}
+.lbox .x{top:10px;right:16px}.lbox .pv{left:8px;top:50%;transform:translateY(-50%)}.lbox .nx{right:8px;top:50%;transform:translateY(-50%)}
 </style>
 </head>
 <body>
@@ -136,8 +164,9 @@ footer img{height:28px;width:auto}
   <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')">&#9776;</button>
   <nav class="nav" onclick="this.classList.remove('open')">
    <a href="#services">Services</a>
-   <a href="#niche">Niche projects</a>
-   <a href="#work">Our work</a>
+   <a href="#work">Latest jobs</a>
+   <a href="#projects">Projects</a>
+   <a href="#before-after">Before &amp; after</a>
    <a href="#farm">Farm wireless</a>
    <a href="#areas">Areas</a>
    <a href="#contact" class="btn">Get a quote</a>
@@ -229,13 +258,6 @@ footer img{height:28px;width:auto}
     <li>3D printing & one-off parts</li>
    </ul>
   </div>
-  <div class="tag" style="margin-top:56px">Builds &amp; projects</div>
-  <h2>Things I've <span class="g">built.</span></h2>
-  <div class="gallery">
-   <a href="assets/build-pinball-finished.jpg" target="_blank"><img src="assets/build-pinball-finished.jpg" alt="Custom pinball cabinet" loading="lazy"><span>Custom pinball cabinet</span></a>
-   <a href="assets/build-pinball-cabinet.jpg" target="_blank"><img src="assets/build-pinball-cabinet.jpg" alt="Pinball cabinet build" loading="lazy"><span>Pinball cabinet build</span></a>
-   <a href="assets/build-pinball-backbox.jpg" target="_blank"><img src="assets/build-pinball-backbox.jpg" alt="Backbox fabrication" loading="lazy"><span>Backbox fabrication</span></a>
-  </div>
  </div>
 </section>
 
@@ -280,20 +302,88 @@ footer img{height:28px;width:auto}
 
 <section id="work" style="padding-top:0">
  <div class="wrap">
-  <div class="tag">Recent work</div>
-  <h2>Jobs I've <span>done.</span></h2>
-  <div class="gallery">
-   <a href="assets/work-comms-rack.jpg" target="_blank"><img src="assets/work-comms-rack.jpg" alt="Comms rack fit-out" loading="lazy"><span>Comms rack fit-out</span></a>
-   <a href="assets/work-meeting-room.jpg" target="_blank"><img src="assets/work-meeting-room.jpg" alt="Teams meeting room" loading="lazy"><span>Teams meeting room</span></a>
-   <a href="assets/work-signage.jpg" target="_blank"><img src="assets/work-signage.jpg" alt="Digital signage screen" loading="lazy"><span>Digital signage screen</span></a>
-   <a href="assets/work-rooftop-link.jpg" target="_blank"><img src="assets/work-rooftop-link.jpg" alt="Wireless link to outbuilding" loading="lazy"><span>Wireless link to outbuilding</span></a>
-   <a href="assets/work-tv-apartment.jpg" target="_blank"><img src="assets/work-tv-apartment.jpg" alt="TV wall mount" loading="lazy"><span>TV wall mount</span></a>
-   <a href="assets/work-tv-lounge.jpg" target="_blank"><img src="assets/work-tv-lounge.jpg" alt="Flush TV mount" loading="lazy"><span>Flush TV mount</span></a>
-   <a href="assets/work-rooftop-link-2.jpg" target="_blank"><img src="assets/work-rooftop-link-2.jpg" alt="Point-to-point wireless link" loading="lazy"><span>Point-to-point wireless link</span></a>
-   <a href="assets/work-tv-bedroom.jpg" target="_blank"><img src="assets/work-tv-bedroom.jpg" alt="Bedroom TV install" loading="lazy"><span>Bedroom TV install</span></a>
+  <div class="tag">Latest jobs</div>
+  <h2>Our latest <span>jobs.</span></h2>
+    <div class="filters">
+   <button class="on" data-f="all">All</button>
+   <button data-f="starlink">Starlink</button>
+   <button data-f="cctv">CCTV</button>
+   <button data-f="network">Networking</button>
+   <button data-f="av">TV &amp; signage</button>
+  </div>
+  <div class="gallery" id="workgal">
+   <a href="assets/work-starlink-commercial.jpg" class="lb" data-cat="starlink"><img src="assets/work-starlink-commercial.jpg" alt="Commercial Starlink install" loading="lazy"><span>Commercial Starlink install<small>Tripod mount on a flat-pan roof</small></span></a>
+   <a href="assets/work-starlink-tripod.jpg" class="lb" data-cat="starlink"><img src="assets/work-starlink-tripod.jpg" alt="Starlink roof mount" loading="lazy"><span>Starlink roof mount<small>Braced tripod mount on a tin roof</small></span></a>
+   <a href="assets/work-starlink-conduit.jpg" class="lb" data-cat="starlink"><img src="assets/work-starlink-conduit.jpg" alt="Starlink with conduit run" loading="lazy"><span>Starlink with conduit run<small>Cable sleeved and fixed down to the eave</small></span></a>
+   <a href="assets/work-roof-mount.jpg" class="lb" data-cat="starlink"><img src="assets/work-roof-mount.jpg" alt="Sealed roof cable entry" loading="lazy"><span>Sealed roof cable entry<small>Waterproof boot and saddled conduit</small></span></a>
+   <a href="assets/work-roof-cable-run.jpg" class="lb" data-cat="starlink"><img src="assets/work-roof-cable-run.jpg" alt="Conduit run across the roof" loading="lazy"><span>Conduit run across the roof<small>Neat, fixed and weatherproof</small></span></a>
+   <a href="assets/work-cctv-shop.jpg" class="lb" data-cat="cctv"><img src="assets/work-cctv-shop.jpg" alt="Workshop CCTV" loading="lazy"><span>Workshop CCTV<small>Turret camera with metal conduit</small></span></a>
+   <a href="assets/work-cctv-conduit.jpg" class="lb" data-cat="cctv"><img src="assets/work-cctv-conduit.jpg" alt="Shed camera install" loading="lazy"><span>Shed camera install<small>Flexible conduit back to the eave</small></span></a>
+   <a href="assets/work-dual-cameras.jpg" class="lb" data-cat="cctv"><img src="assets/work-dual-cameras.jpg" alt="Dual camera corner" loading="lazy"><span>Dual camera corner<small>Two angles, one clean conduit drop</small></span></a>
+   <a href="assets/work-shed-camera-ap.jpg" class="lb" data-cat="cctv"><img src="assets/work-shed-camera-ap.jpg" alt="Shed camera & Wi-Fi" loading="lazy"><span>Shed camera & Wi-Fi<small>Camera and access point on the purlin</small></span></a>
+   <a href="assets/work-doorway-camera.jpg" class="lb" data-cat="cctv"><img src="assets/work-doorway-camera.jpg" alt="Doorway camera" loading="lazy"><span>Doorway camera<small>Covering the entry to a storage shed</small></span></a>
+   <a href="assets/work-shed-camera-link.jpg" class="lb" data-cat="cctv"><img src="assets/work-shed-camera-link.jpg" alt="Shed camera & wireless link" loading="lazy"><span>Shed camera & wireless link<small>Camera fed by a point-to-point link</small></span></a>
+   <a href="assets/work-retail-camera.jpg" class="lb" data-cat="cctv"><img src="assets/work-retail-camera.jpg" alt="Retail store CCTV" loading="lazy"><span>Retail store CCTV<small>Ceiling-mounted dome over the shop floor</small></span></a>
+   <a href="assets/work-cctv-eave.jpg" class="lb" data-cat="cctv"><img src="assets/work-cctv-eave.jpg" alt="Eave dome camera" loading="lazy"><span>Eave dome camera<small>Tucked under the eave on a new home</small></span></a>
+   <a href="assets/work-comms-rack.jpg" class="lb" data-cat="network"><img src="assets/work-comms-rack.jpg" alt="Comms rack fit-out" loading="lazy"><span>Comms rack fit-out<small>Patching, switching and AV in one rack</small></span></a>
+   <a href="assets/work-wireless-pole.jpg" class="lb" data-cat="network"><img src="assets/work-wireless-pole.jpg" alt="Building-to-building link" loading="lazy"><span>Building-to-building link<small>Pole-mounted wireless bridge</small></span></a>
+   <a href="assets/work-exterior-conduit.jpg" class="lb" data-cat="network"><img src="assets/work-exterior-conduit.jpg" alt="Exterior cable runs" loading="lazy"><span>Exterior cable runs<small>Painted conduit to match the house</small></span></a>
+   <a href="assets/work-meeting-room.jpg" class="lb" data-cat="av"><img src="assets/work-meeting-room.jpg" alt="Teams meeting room" loading="lazy"><span>Teams meeting room<small>Display, camera bar and touch panel</small></span></a>
+   <a href="assets/work-signage.jpg" class="lb" data-cat="av"><img src="assets/work-signage.jpg" alt="Digital signage screen" loading="lazy"><span>Digital signage screen<small>Promo content on a customer-facing screen</small></span></a>
+   <a href="assets/work-tv-apartment.jpg" class="lb" data-cat="av"><img src="assets/work-tv-apartment.jpg" alt="TV wall mount" loading="lazy"><span>TV wall mount<small>Flush mount in a new apartment</small></span></a>
+   <a href="assets/work-tv-lounge.jpg" class="lb" data-cat="av"><img src="assets/work-tv-lounge.jpg" alt="Flush TV mount" loading="lazy"><span>Flush TV mount<small>Cables hidden, soundbar below</small></span></a>
   </div>
  </div>
 </section>
+
+<section id="projects" style="padding-top:0">
+ <div class="wrap">
+  <div class="tag">Builds &amp; projects</div>
+  <h2>Things I've <span class="g">built.</span></h2>
+  <div class="feature">
+   <a href="assets/build-smart-bookshelf.jpg" class="lb"><img src="assets/build-smart-bookshelf.jpg" alt="Smart bookshelf with LED-lit shelves and touchscreen" loading="lazy"></a>
+   <div>
+    <div class="tag">Featured build</div>
+    <h3>Smart <span class="g">bookshelf</span></h3>
+    <p class="muted">A Raspberry Pi powered bookshelf I designed and built from scratch. Hold a book up to the camera and it recognises it, logs it, and lights up the shelf it belongs on.</p>
+    <ul class="ticks">
+     <li>Camera book recognition</li>
+     <li>Genre-zoned LED lighting on every shelf</li>
+     <li>7" touchscreen control panel</li>
+     <li>Family reading profiles, history &amp; achievements</li>
+     <li>AI book recommendations &amp; audio clips</li>
+    </ul>
+   </div>
+  </div>
+  <div class="gallery">
+   <a href="assets/build-dragon-punch-pickup.jpg" class="lb"><img src="assets/build-dragon-punch-pickup.jpg" alt="Dragon Punch: before" loading="lazy"><span>Dragon Punch: before<small>Picked up rusty and tired</small></span></a>
+   <a href="assets/build-dragon-punch-progress.jpg" class="lb"><img src="assets/build-dragon-punch-progress.jpg" alt="Dragon Punch: during" loading="lazy"><span>Dragon Punch: during<small>Stripped, rust treated, top half resprayed</small></span></a>
+   <a href="assets/build-dragon-punch-refurb.jpg" class="lb"><img src="assets/build-dragon-punch-refurb.jpg" alt="Dragon Punch: after" loading="lazy" style="object-position:top"><span>Dragon Punch: after<small>Fully refurbished and back in action</small></span></a>
+   <a href="assets/build-pinball-finished.jpg" class="lb"><img src="assets/build-pinball-finished.jpg" alt="Custom pinball cabinet" loading="lazy"><span>Custom pinball cabinet<small>Virtual pinball, built from scratch</small></span></a>
+   <a href="assets/build-pinball-backbox.jpg" class="lb"><img src="assets/build-pinball-backbox.jpg" alt="Pinball backbox" loading="lazy"><span>Pinball backbox<small>Fabricated steel backbox with screens</small></span></a>
+   <a href="assets/build-pinball-cabinet.jpg" class="lb"><img src="assets/build-pinball-cabinet.jpg" alt="Pinball cabinet build" loading="lazy"><span>Pinball cabinet build<small>Custom artwork, buttons & coin door</small></span></a>
+   <a href="assets/build-tv-repair.jpg" class="lb"><img src="assets/build-tv-repair.jpg" alt="TV board-level repair" loading="lazy"><span>TV board-level repair<small>Power and main board diagnosis</small></span></a>
+   <a href="assets/build-tv-repair-2.jpg" class="lb"><img src="assets/build-tv-repair-2.jpg" alt="TV repair" loading="lazy"><span>TV repair<small>Boards and backlight checked and fixed</small></span></a>
+  </div>
+ </div>
+</section>
+
+<section id="before-after" style="padding-top:0">
+ <div class="wrap">
+  <div class="tag">Before &amp; after</div>
+  <h2>Fixing other people's <span class="g">work.</span></h2>
+  <p class="muted" style="margin-top:12px;max-width:680px">Rushed installs, cables everywhere, gear screwed straight to the wall. I get called in to sort it out properly. Here's what that looks like.</p>
+  <div class="ba-job">
+   <h3>Garage network clean-up</h3>
+   <p class="muted">Router, recorder, UPS and power boards screwed to the wall with cables hanging everywhere. Now it's all in a locked, ventilated wall cabinet.</p>
+   <div class="ba">
+    <a href="assets/ba-wall-before.jpg" class="lb"><img src="assets/ba-wall-before.jpg" alt="Garage network gear screwed to the wall, before" loading="lazy"><em class="before">Before</em></a>
+    <a href="assets/ba-wall-after.jpg" class="lb"><img src="assets/ba-wall-after.jpg" alt="Same gear housed in a wall cabinet, after" loading="lazy"><em class="after">After</em></a>
+   </div>
+  </div>
+ </div>
+</section>
+
 
 <section id="process" style="padding-top:0">
  <div class="wrap">
@@ -383,5 +473,20 @@ footer img{height:28px;width:auto}
 </footer>
 <a class="callbar" href="tel:0475704857">Call Sam &middot; 0475 704 857</a>
 <script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+<div class="lbox" id="lbox"><button class="x" aria-label="Close">&times;</button><button class="pv" aria-label="Previous">&#8249;</button><img alt=""><p></p><button class="nx" aria-label="Next">&#8250;</button></div>
+<script>
+(function(){
+ var fb=document.querySelectorAll('.filters button'),wt=document.querySelectorAll('#workgal a');
+ fb.forEach(function(b){b.addEventListener('click',function(){fb.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.dataset.f;wt.forEach(function(t){t.classList.toggle('hide',f!=='all'&&t.dataset.cat!==f)})})});
+ var box=document.getElementById('lbox'),im=box.querySelector('img'),cap=box.querySelector('p'),list=[],idx=0;
+ function show(i){idx=(i+list.length)%list.length;var a=list[idx];im.src=a.getAttribute('href');var sp=a.querySelector('span,em');cap.textContent=sp?sp.childNodes[0].textContent:(a.querySelector('img').alt||'');}
+ document.querySelectorAll('a.lb').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var g=a.closest('.gallery,.ba,.feature');list=[].slice.call((g||document).querySelectorAll('a.lb')).filter(function(x){return !x.classList.contains('hide')});show(list.indexOf(a));box.classList.add('open')})});
+ box.querySelector('.x').onclick=function(){box.classList.remove('open')};
+ box.querySelector('.pv').onclick=function(e){e.stopPropagation();show(idx-1)};
+ box.querySelector('.nx').onclick=function(e){e.stopPropagation();show(idx+1)};
+ box.addEventListener('click',function(e){if(e.target===box)box.classList.remove('open')});
+ document.addEventListener('keydown',function(e){if(!box.classList.contains('open'))return;if(e.key==='Escape')box.classList.remove('open');if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
+})();
+</script>
 </body>
 </html>
