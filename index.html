@@ -156,6 +156,17 @@ footer img{height:28px;width:auto}
 .lbox p{color:#fff;margin-top:14px;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:18px;text-align:center}
 .lbox button{position:absolute;background:none;border:none;color:#fff;font-size:40px;cursor:pointer;padding:12px;line-height:1}
 .lbox .x{top:10px;right:16px}.lbox .pv{left:8px;top:50%;transform:translateY(-50%)}.lbox .nx{right:8px;top:50%;transform:translateY(-50%)}
+
+.about{display:block;max-width:900px;gap:48px;align-items:start;background:var(--panel);border:1px solid var(--line);padding:40px}
+.about .pic{aspect-ratio:4/5;background:#0f0f0f;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.about .pic img{width:100%;height:100%;object-fit:cover}
+.about .pic .ph-box{color:var(--muted);font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.08em;text-align:center;padding:20px}
+.about h2{margin-bottom:16px}
+.about p{margin-top:14px}
+.creds{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.creds span{border:1px solid var(--line);padding:10px 16px;font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.04em;font-size:16px}
+.creds span::before{content:"\2713  ";color:var(--green)}
+@media(max-width:900px){.about{grid-template-columns:1fr;gap:28px;padding:24px}.about .pic{max-width:320px}}
 </style>
 </head>
 <body>
@@ -170,7 +181,7 @@ footer img{height:28px;width:auto}
    <a href="#projects">Projects</a>
    <a href="#before-after">Before &amp; after</a>
    <a href="#farm">Farm wireless</a>
-   <a href="#areas">Areas</a>
+   <a href="#about">About</a><a href="#areas">Areas</a>
    <a href="#contact" class="btn">Get a quote</a>
   </nav>
  </div>
@@ -179,7 +190,7 @@ footer img{height:28px;width:auto}
 <main id="top">
 
 <section class="hero" style="padding:0">
- <img src="assets/hero.jpg" alt="Starlink dish on a Queenslander roof in Far North Queensland">
+ <img src="assets/hero-crop.jpg" alt="Starlink dish on a roof mount in Far North Queensland">
  <div class="wrap">
   <div class="tag">Innisfail &middot; Far North Queensland</div>
   <h1>Connected.<br>Secure.<br>On screen.</h1>
@@ -200,13 +211,13 @@ footer img{height:28px;width:auto}
 <section id="services">
  <div class="wrap">
   <div class="head">
-   <div class="tag">What we do</div>
+   <div class="tag">What I do</div>
    <h2>Four services. Done properly.</h2>
-   <p class="muted">Everything is installed neat, tested on site and explained before we leave.</p>
+   <p class="muted">Everything is installed neat, tested on site and explained before I leave.</p>
   </div>
   <div class="services">
    <article class="card">
-    <img src="assets/starlink.jpg" alt="Starlink dish on a roof mount" loading="lazy">
+    <img src="assets/svc-starlink.jpg" alt="Starlink dish on a roof mount" loading="lazy">
     <div class="body">
      <h3>Starlink installs</h3>
      <p>Fast, reliable internet anywhere in the region, mounted properly so it stays up through the wet season.</p>
@@ -214,7 +225,7 @@ footer img{height:28px;width:auto}
     </div>
    </article>
    <article class="card">
-    <img src="assets/networking.jpg" alt="Tidy network rack with patch cables" loading="lazy">
+    <img src="assets/svc-networking.jpg" alt="Tidy network rack with patch cables" loading="lazy">
     <div class="body">
      <h3>Networking & Wi-Fi</h3>
      <p>Fix the dead spots and the dropouts. Wired where it matters, strong Wi-Fi everywhere else.</p>
@@ -222,7 +233,7 @@ footer img{height:28px;width:auto}
     </div>
    </article>
    <article class="card">
-    <img src="assets/cctv.jpg" alt="Security camera under a house eave" loading="lazy">
+    <img src="assets/svc-cctv.jpg" alt="Security camera on a building wall" loading="lazy">
     <div class="body">
      <h3>CCTV & security</h3>
      <p>Quality IP camera systems you can check from your phone, set up to record what matters.</p>
@@ -230,10 +241,10 @@ footer img{height:28px;width:auto}
     </div>
    </article>
    <article class="card">
-    <img src="assets/signage.jpg" alt="Digital menu screen in a cafe" loading="lazy">
+    <img src="assets/svc-signage.jpg" alt="Digital promo screen in a shop" loading="lazy">
     <div class="body">
      <h3>Digital signage</h3>
-     <p>Screens that sell for you. We install them and keep the content fresh so you don't have to.</p>
+     <p>Screens that sell for you. I install them and keep the content fresh so you don't have to.</p>
      <ul><li>Menu boards, window and in-store screens</li><li>Mounting, power and media players</li><li>Ongoing content management plans</li></ul>
     </div>
    </article>
@@ -305,7 +316,7 @@ footer img{height:28px;width:auto}
 <section id="work" style="padding-top:0">
  <div class="wrap">
   <div class="tag">Latest jobs</div>
-  <h2>Our latest <span>jobs.</span></h2>
+  <h2>Work I've <span>done.</span></h2>
     <div class="filters">
    <button class="on" data-f="all">All</button>
    <button data-f="starlink">Starlink</button>
@@ -340,8 +351,8 @@ footer img{height:28px;width:auto}
 
 <section id="projects" style="padding-top:0">
  <div class="wrap">
-  <div class="tag">Builds &amp; projects</div>
-  <h2>Things I've <span class="g">built.</span></h2>
+  <div class="tag">Builds &amp; repairs</div>
+  <h2>Things I've built <span class="g">&amp; fixed.</span></h2>
   <div class="feature">
    <a href="assets/build-smart-bookshelf.jpg" class="lb"><img src="assets/build-smart-bookshelf.jpg" alt="Smart bookshelf with LED-lit shelves and touchscreen" loading="lazy"></a>
    <div>
@@ -364,6 +375,7 @@ footer img{height:28px;width:auto}
    <a href="assets/build-pinball-finished.jpg" class="lb"><img src="assets/build-pinball-finished.jpg" alt="Custom pinball cabinet" loading="lazy"><span>Custom pinball cabinet<small>Virtual pinball, built from scratch</small></span></a>
    <a href="assets/build-pinball-backbox.jpg" class="lb"><img src="assets/build-pinball-backbox.jpg" alt="Pinball backbox" loading="lazy"><span>Pinball backbox<small>Fabricated steel backbox with screens</small></span></a>
    <a href="assets/build-pinball-cabinet.jpg" class="lb"><img src="assets/build-pinball-cabinet.jpg" alt="Pinball cabinet build" loading="lazy"><span>Pinball cabinet build<small>Custom artwork, buttons & coin door</small></span></a>
+   <a href="assets/build-med-case.jpg" class="lb"><img src="assets/build-med-case.jpg" alt="Custom 3D printed chiller case" loading="lazy"><span>Custom chiller case<small>3D printed, with lift-out trays and snap latches</small></span></a>
    <a href="assets/build-tv-repair.jpg" class="lb"><img src="assets/build-tv-repair.jpg" alt="TV board-level repair" loading="lazy"><span>TV board-level repair<small>Power and main board diagnosis</small></span></a>
    <a href="assets/build-tv-repair-2.jpg" class="lb"><img src="assets/build-tv-repair-2.jpg" alt="TV repair" loading="lazy"><span>TV repair<small>Boards and backlight checked and fixed</small></span></a>
   </div>
@@ -395,6 +407,23 @@ footer img{height:28px;width:auto}
 </section>
 
 
+<section id="about" style="padding-top:0">
+ <div class="wrap">
+  <div class="about">
+   <div>
+    <div class="tag">About</div>
+    <h2>G'day, I'm <span class="g">Sam.</span></h2>
+    <p>NQ Data is me: a local installer based in Innisfail. When you call, you get me. I quote the job, I do the install, and I'm the one who answers the phone if something needs a tweak later.</p>
+    <p>I've been doing this work for over 5 years, from home Wi-Fi and CCTV through to commercial comms racks, meeting rooms and Starlink on remote properties. I care about the parts most people never see: neat cable runs, labelled ports and gear set up to handle FNQ weather.</p>
+    <div class="creds">
+     <span>ABN 19 853 808 895</span>
+     <span>Local to Innisfail</span>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
 <section id="process" style="padding-top:0">
  <div class="wrap">
   <div class="head">
@@ -402,7 +431,7 @@ footer img{height:28px;width:auto}
    <h2>Simple from start to finish.</h2>
   </div>
   <div class="steps">
-   <div class="step"><h3>Quote</h3><p>Tell us what you need. You'll get a clear, fixed quote with no surprises.</p></div>
+   <div class="step"><h3>Quote</h3><p>Tell me what you need. You'll get a clear, fixed quote with no surprises.</p></div>
    <div class="step"><h3>Install</h3><p>Booked in, installed neat, tested and walked through with you on the day.</p></div>
    <div class="step"><h3>Support</h3><p>Local and a phone call away if anything needs a tweak down the track.</p></div>
   </div>
@@ -440,7 +469,7 @@ footer img{height:28px;width:auto}
    <h2 style="margin-bottom:32px">Get a free quote.</h2>
    <div><span class="muted">Phone</span><a href="tel:0475704857">0475 704 857</a></div>
    <div><span class="muted">Email</span><a href="mailto:sam@nqdata.com.au">sam@nqdata.com.au</a></div>
-   <p class="muted">Send through a few details and we'll get back to you within one business day.</p>
+   <p class="muted">Send through a few details and I'll get back to you within one business day.</p>
   </div>
   <form method="POST" action="https://formsubmit.co/sam@nqdata.com.au">
    <input type="hidden" name="_subject" value="New NQ Data quote request">
